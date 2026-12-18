@@ -1,0 +1,162 @@
+{
+ "crawl.desktop.embed_and_doc_or_ext": {
+  "value": 6655,
+  "definition": "2026-12-01 desktop root pages with <embed> and UseCounter 3046 or 3048"
+ },
+ "crawl.desktop.embed_and_doc_or_ext_pct": {
+  "value": 0.05936631918116406,
+  "definition": "Percent of 2026-12-01 desktop root pages with <embed> and UseCounter 3046 or 3048"
+ },
+ "crawl.desktop.pages_with_3046": {
+  "value": 23628,
+  "definition": "2026-12-01 desktop root pages hitting PluginElementLoadedDocument (3046)"
+ },
+ "crawl.desktop.pages_with_3048": {
+  "value": 3128,
+  "definition": "2026-12-01 desktop root pages hitting PluginElementLoadedExternal (3048)"
+ },
+ "crawl.desktop.pages_with_embed": {
+  "value": 13450,
+  "definition": "2026-12-01 desktop root pages with <embed> in DOM"
+ },
+ "crawl.desktop.pages_with_embed_pct": {
+  "value": 0.11998151660205209,
+  "definition": "Percent of 2026-12-01 desktop root pages with <embed>"
+ },
+ "crawl.desktop.root_pages": {
+  "value": 11210060,
+  "definition": "2026-12-01 desktop root pages"
+ },
+ "crawl.desktop.top1m_embed": {
+  "value": 429,
+  "definition": "2026-12-01 desktop top-1M root pages with <embed> in DOM"
+ },
+ "crawl.desktop.top1m_embed_and_doc_or_ext": {
+  "value": 172,
+  "definition": "2026-12-01 desktop top-1M root pages with <embed> and UseCounter 3046 or 3048"
+ },
+ "crawl.desktop.top1m_root_pages": {
+  "value": 639942,
+  "definition": "2026-12-01 desktop root pages with rank <= 1,000,000"
+ },
+ "crawl.mobile.embed_and_doc_or_ext": {
+  "value": 9160,
+  "definition": "2026-12-01 mobile root pages with <embed> and UseCounter 3046 or 3048"
+ },
+ "crawl.mobile.embed_and_doc_or_ext_pct": {
+  "value": 0.06293939911563273,
+  "definition": "Percent of 2026-12-01 mobile root pages with <embed> and UseCounter 3046 or 3048"
+ },
+ "crawl.mobile.pages_with_3046": {
+  "value": 27759,
+  "definition": "2026-12-01 mobile root pages hitting PluginElementLoadedDocument (3046)"
+ },
+ "crawl.mobile.pages_with_3048": {
+  "value": 3553,
+  "definition": "2026-12-01 mobile root pages hitting PluginElementLoadedExternal (3048)"
+ },
+ "crawl.mobile.pages_with_embed": {
+  "value": 16086,
+  "definition": "2026-12-01 mobile root pages with <embed> in DOM"
+ },
+ "crawl.mobile.pages_with_embed_pct": {
+  "value": 0.11052873080502927,
+  "definition": "Percent of 2026-12-01 mobile root pages with <embed>"
+ },
+ "crawl.mobile.root_pages": {
+  "value": 14553682,
+  "definition": "2026-12-01 mobile root pages"
+ },
+ "crawl.mobile.top1m_embed": {
+  "value": 385,
+  "definition": "2026-12-01 mobile top-1M root pages with <embed> in DOM"
+ },
+ "crawl.mobile.top1m_embed_and_doc_or_ext": {
+  "value": 144,
+  "definition": "2026-12-01 mobile top-1M root pages with <embed> and UseCounter 3046 or 3048"
+ },
+ "crawl.mobile.top1m_root_pages": {
+  "value": 749575,
+  "definition": "2026-12-01 mobile root pages with rank <= 1,000,000"
+ },
+ "crawl.tail_desktop_est.tib": {
+  "value": 3.74,
+  "definition": "Dry-run TiB estimate for scanning all desktop root HTML response bodies (all ranks)"
+ },
+ "crawl.tail_mobile_est.tib": {
+  "value": 5.099,
+  "definition": "Dry-run TiB estimate for scanning all mobile root HTML response bodies (all ranks)"
+ },
+ "q2.active_bodies": {
+  "value": 0,
+  "definition": "Distinct bodies in sample_data.requests_10k with potentially active <embed code> after manual review"
+ },
+ "q2.dead_java_applet_bodies": {
+  "value": 4,
+  "definition": "Distinct JS bodies in sample_data.requests_10k constructing dead application/x-java-applet <embed code> tags"
+ },
+ "q2.distinct_bodies": {
+  "value": 11,
+  "definition": "Distinct response bodies matching in sample_data.requests_10k"
+ },
+ "q2.embed_code_tag_rows": {
+  "value": 8,
+  "definition": "Requests in sample_data.requests_10k with <embed ... code=...> tag"
+ },
+ "q2.js_setattr_code_rows": {
+  "value": 13,
+  "definition": "Requests in sample_data.requests_10k with setAttribute(\"code\", ...) and embed"
+ },
+ "q2.matching_requests": {
+  "value": 21,
+  "definition": "Matching HTML/JS requests in sample_data.requests_10k"
+ },
+ "q2.unrelated_setattr_bodies": {
+  "value": 7,
+  "definition": "Distinct JS bodies in sample_data.requests_10k calling setAttribute(\"code\", ...) on non-<embed> targets"
+ },
+ "q3a_desktop_top1m.active_pages": {
+  "value": 0,
+  "definition": "Distinct desktop top-1M root pages with potentially active <embed code>"
+ },
+ "q3a_desktop_top1m.active_upper_pct": {
+  "value": 0.0005764379931383345,
+  "definition": "95% Clopper-Pearson upper bound (%) for active <embed code> on desktop top-1M root pages"
+ },
+ "q3a_desktop_top1m.matching_pages": {
+  "value": 1,
+  "definition": "Distinct desktop top-1M root pages matching <embed ... code=...>"
+ },
+ "q3b_mobile_top1m.active_pages": {
+  "value": 0,
+  "definition": "Distinct mobile top-1M root pages with potentially active <embed code>"
+ },
+ "q3b_mobile_top1m.active_upper_pct": {
+  "value": 0.000492128256290858,
+  "definition": "95% Clopper-Pearson upper bound (%) for active <embed code> on mobile top-1M root pages"
+ },
+ "q3b_mobile_top1m.matching_pages": {
+  "value": 0,
+  "definition": "Distinct mobile top-1M root pages matching <embed ... code=...>"
+ },
+ "queries.q1.tib": {
+  "value": 0.1057,
+  "definition": "TiB processed by q1_pages_counts.sql"
+ },
+ "queries.q2.tib": {
+  "value": 0.1248,
+  "definition": "TiB processed by q2_sample_10k.sql"
+ },
+ "queries.q3a.tib": {
+  "value": 0.5163,
+  "definition": "TiB processed by q3a_desktop_top1m_html.sql"
+ },
+ "queries.q3b.tib": {
+  "value": 0.7995,
+  "definition": "TiB processed by q3b_mobile_top1m_html.sql"
+ },
+ "queries.total.tib": {
+  "value": 1.5463,
+  "definition": "Total TiB processed across q1-q3b"
+ }
+}
